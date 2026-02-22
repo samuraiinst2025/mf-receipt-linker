@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# MF Receipt Linker
+*.csv
+*.zip
+添付済/
+未添付/
+.DS_Store
+
+# Brainstorm context
+Brainstorm/
+brain/
